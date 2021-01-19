@@ -4,9 +4,9 @@
 * Страница создания момента:
 ![](https://raw.githubusercontent.com/CUzkov/m-skull/main/images_wiki/create_window.png)
 * Страница главной галереи:
-![](https://raw.githubusercontent.com/CUzkov/m-skull/main/images_wiki/gallery.png)
+![](https://raw.githubusercontent.com/CUzkov/m-skull/main/images_wiki/galley.png)
 * Страница поиска:
-![]()
+![](https://github.com/CUzkov/m-skull/blob/main/images_wiki/search_page.png)
 * Страница профиля:
 ![](https://raw.githubusercontent.com/CUzkov/m-skull/main/images_wiki/profile_page.png)
 * Настройки:
